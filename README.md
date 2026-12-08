@@ -39,8 +39,12 @@
 
 ```
 index.html            صفحة الموقع
-assets/css/style.css  التنسيقات والتصميم
+assets/css/style.css  التنسيقات والتصميم (الأساس)
+assets/css/theme-light.css  الثيم الفاتح (أبيض × أزرق) — يُحمَّل فوق الأساس
 assets/js/main.js     الألعاب + الباقات + الربط بواتساب + التفاعلات
+assets/img/og-image.jpg  صورة المشاركة على واتساب/فيسبوك (Open Graph 1200×630)
+robots.txt            توجيهات محركات البحث
+sitemap.xml           خريطة الموقع
 ```
 
 ## تشغيل الموقع

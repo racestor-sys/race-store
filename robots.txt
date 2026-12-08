@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://racestor-sys.github.io/race-store/sitemap.xml
