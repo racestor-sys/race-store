@@ -64,7 +64,7 @@ const GAMES = {
         mode: "بالـ ID",
         note: "⭐ العضويات بتتفعل على الـ ID فور تأكيد الطلب — مفيش بيانات دخول مطلوبة.",
         items: [
-          { name: "أسبوعي", unit: "عضوية ID", price: 125, textName: true },
+          { name: "أسبوعي", unit: "عضوية ID", price: 110, textName: true },
           { name: "شهري", unit: "عضوية ID", price: 550, textName: true },
           { name: "مستوى", unit: "عضوية ID", price: 210, textName: true },
         ],
@@ -347,7 +347,7 @@ const GAMES = {
           { name: "سبوتيفاي", unit: "3 شهور", price: 120, textName: true },
           { name: "شاهد", unit: "اشتراك", price: 120, textName: true },
           { name: "واتشيت", unit: "اشتراك", price: 120, textName: true },
-          { name: "سناب شات", unit: "سنة", price: 400, textName: true },
+          { name: "سناب شات", unit: "سنة", price: 250, textName: true },
           { name: "كاب كات برو", unit: "شهر", price: 200, textName: true },
         ],
       },
