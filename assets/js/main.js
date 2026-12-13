@@ -153,9 +153,9 @@ const GAMES = {
           { name: "1000", unit: "كوين", price: 500 },
           { name: "2000", unit: "كوين", price: 920 },
           { name: "3000", unit: "كوين", price: 1350 },
-          { name: "5000", unit: "كوين", price: 2050 },
-          { name: "10000", unit: "كوين", price: 3600 },
-          { name: "15000", unit: "كوين", price: 5200 },
+          { name: "5000", unit: "كوين", price: 2200 },
+          { name: "10000", unit: "كوين", price: 3800 },
+          { name: "15000", unit: "كوين", price: 5500 },
         ],
       },
 
