@@ -174,22 +174,6 @@ const GAMES = {
           { name: "عصام الحضري", unit: "بياكدج", price: 50, textName: true },
         ],
       },
-
-      special: {
-        label: "🔥 كوينز مميزة",
-        emoji: "🔥",
-        accent: "#f59e0b",
-        accentInk: "#d97706",
-        orderLabel: "عروض كوينز بيس المميزة",
-        mode: "أكونت + ربط كونامي",
-        note: "🔥 عروض كوينز بيس المميزة — كميات مختارة بأسعار خاصة، وبتتفعل على الأكونت المربوط بكونامي.",
-        items: [
-          { name: "190", unit: "كوين", price: 70 },
-          { name: "500", unit: "كوين", price: 180 },
-          { name: "1500", unit: "كوين", price: 485 },
-          { name: "4500", unit: "كوين", price: 1360 },
-        ],
-      },
     },
   },
 
